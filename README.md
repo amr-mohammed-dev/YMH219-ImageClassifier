@@ -4,7 +4,7 @@ ML.NET kullanılarak geliştirilmiş, etiketli bir görüntü veri seti üzerind
 
 ## Veri Seti ve Eğitim Ortamı
 
-- **Veri Seti:** Yerel bilgisayarda oluşturulan 2 kategorili etiketli görüntü veri seti (`Cat` ve `Dog` sınıfları)
+- **Veri Seti:** Yerel bilgisayarda oluşturulan 2 kategorili etiketli görüntü veri seti (`Kedi` ve `Kopek` sınıfları)
 - **Eğitim Ortamı:** Yerel Bilgisayar (Local CPU)
 - **Model Mimarisi:** MobileNetV2 Transfer Learning (20 Epoch)
 
